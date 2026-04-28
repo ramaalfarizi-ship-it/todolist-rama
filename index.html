@@ -1,0 +1,22 @@
+# Program Input Ulasan Film Sederhana
+print("--- Program Input Tugas Ulasan Film ---")
+
+# Mengambil input dari pengguna
+judul_film = input("Masukkan Judul Film: ")
+skor = input("Masukkan Skor Film (1-10): ")
+analisis = input("Tuliskan kesimpulan singkat: ")
+
+# Menampilkan output dengan format yang rapi
+print("\n" + "="*30)
+print("HASIL REVIEW FILM")
+print("="*30)
+print(f"Judul         : {judul_film}")
+print(f"Rating        : {skor}/10")
+print(f"Analisis Anda : {analisis}")
+print("="*30)
+
+# Contoh penggunaan perulangan (Looping) jika skor rendah
+if int(skor) < 7:
+    print("Catatan: Film ini mungkin memiliki banyak kekurangan.")
+else:
+    print("Catatan: Film ini sangat direkomendasikan!")
